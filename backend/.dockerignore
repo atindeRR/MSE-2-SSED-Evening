@@ -1,4 +1,9 @@
 node_modules
-npm-debug.log
-.env
 tests
+.git
+coverage
+.env
+.env.*
+npm-debug.log*
+*.log
+db

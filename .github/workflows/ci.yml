@@ -33,15 +33,15 @@ jobs:
           ref: main
           path: instructor-evaluation
 
-      - name: Show submission identity
-        run: |
-          echo "Repository: $GITHUB_REPOSITORY"
-          echo "Commit: $GITHUB_SHA"
-          if [ -f submission.json ]; then
-            cat submission.json
-          else
-            echo "::warning::submission.json is missing"
-          fi
+      # - name: Show submission identity
+      #   run: |
+      #     echo "Repository: $GITHUB_REPOSITORY"
+      #     echo "Commit: $GITHUB_SHA"
+      #     if [ -f submission.json ]; then
+      #       cat submission.json
+      #     else
+      #       echo "::warning::submission.json is missing"
+      #     fi
 
       - name: Check required files
         run: bash instructor-evaluation/scripts/check-required-files.sh
